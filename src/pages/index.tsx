@@ -6,10 +6,10 @@ const Home: NextPage = (props) => {
   return (
     <div>
       <Head>
-        <title>Solana Scaffold</title>
+        <title>RaffluxNet (RFX)</title>
         <meta
           name="description"
-          content="Solana Scaffold"
+          content="RaffluxNet (RFX)"
         />
       </Head>
       <HomeView />
