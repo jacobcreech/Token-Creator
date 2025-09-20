@@ -1,5 +1,5 @@
 {
-  "name": "solana-dapp-next",
+  "name": "raffluxnet",
   "version": "0.1.0",
   "license": "MIT",
   "private": false,
@@ -14,6 +14,7 @@
     "@headlessui/react": "^1.5.0",
     "@heroicons/react": "^1.0.5",
     "@metaplex-foundation/mpl-token-metadata": "^2.5.2",
+    "@solana-mobile/wallet-adapter-mobile": "^2.2.3",
     "@solana/buffer-layout": "^4.0.0",
     "@solana/spl-token": "^0.2.0",
     "@solana/wallet-adapter-base": "^0.9.3",

@@ -14,6 +14,12 @@ import { clusterApiUrl } from '@solana/web3.js';
 import { FC, ReactNode, useCallback, useMemo } from 'react';
 import { AutoConnectProvider, useAutoConnect } from './AutoConnectProvider';
 import { notify } from "../utils/notifications";
+import {
+    createDefaultAddressSelector,
+    createDefaultAuthorizationResultCache,
+    createDefaultWalletNotFoundHandler,
+    MobileWalletAdapter
+} from '@solana-mobile/wallet-adapter-mobile';
 
 const WalletContextProvider: FC<{ children: ReactNode }> = ({ children }) => {
     const { autoConnect } = useAutoConnect();
@@ -22,6 +28,17 @@ const WalletContextProvider: FC<{ children: ReactNode }> = ({ children }) => {
 
     const wallets = useMemo(
         () => [
+            new MobileWalletAdapter({
+                addressSelector: createDefaultAddressSelector(),
+                appIdentity: {
+                    name: 'RaffluxNet',
+                    uri: '/',
+                    icon: 'favicon.ico',
+                },
+                authorizationResultCache: createDefaultAuthorizationResultCache(),
+                cluster: network,
+                onWalletNotFound: createDefaultWalletNotFoundHandler(),
+            }),
             new PhantomWalletAdapter(),
             new SolflareWalletAdapter(),
             new SolletWalletAdapter({ network }),

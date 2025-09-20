@@ -1,10 +1,10 @@
-# Solana Token Creator
+# RaffluxNet (RFX)
 
 ## Creating a Solana Token
 
 [Demo](https://token-creator-lac.vercel.app/)
 
-You can use the token creator application to create a token and
+You can use the RaffluxNet (RFX) application to create a token and
 sent it to your wallet. This application is purely for demonstration
 purposes.
 
